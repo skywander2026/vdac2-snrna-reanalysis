@@ -1,0 +1,46 @@
+{
+  "_README": "Template for a Zenodo deposition. Fill the three REPLACE_... placeholders, then POST this object's 'metadata' block to https://zenodo.org/api/deposit/depositions. After publishing, copy the issued DOI into the manuscript's Data Availability Statement, CITATION.cff and 投稿材料/Submission_Checklist.md.",
+
+  "metadata": {
+    "upload_type": "software",
+    "publication_date": "2026-11-05",
+    "title": "VDAC2 snRNA-seq re-analysis: depth-aware reproduction package (v1.0.0)",
+    "creators": [
+      {
+        "name": "Yu, Dianjun",
+        "affiliation": "Department of Urology, Ningbo Medical Center Lihuili Hospital, Ningbo, Zhejiang, China",
+        "orcid": "REPLACE_WITH_YOUR_ORCID"
+      }
+    ],
+    "description": "Reproducible Python re-analysis of the GSE169379 muscle-invasive bladder cancer single-nucleus RNA-seq count matrix (67,988 nuclei, 33,538 genes, 25 patients). Shows that defining a VDAC2-positive nucleus by >=1 UMI largely stratifies library depth (median 8,003 vs 4,094 UMI) and, with cell-level pseudoreplication, produces a near-unidirectional genome-wide spurious upregulation signal that largely disappears after depth matching. Reports a descriptive VDAC2-OXPHOS co-expression at patient level (rho=0.559, n=25) and in TCGA-BLCA (rho=0.697, n=428). Contains six analysis scripts, eight small input tables, all derived result tables and seven 300 dpi figures with vector sources. The 1.75 GB h5ad count matrix is NOT included; see README.md for the GEO download.",
+    "access_right": "open",
+    "license": "MIT",
+    "version": "1.0.0",
+    "language": "eng",
+    "keywords": [
+      "single-nucleus RNA-seq",
+      "VDAC2",
+      "muscle-invasive bladder cancer",
+      "library depth",
+      "detection bias",
+      "pseudobulk",
+      "reproducible research",
+      "negative results"
+    ],
+    "notes": "Accompanies the manuscript 'Detection-Based Stratification Inflates Single-Nucleus Differential Expression: A Depth-Aware Re-Analysis of VDAC2 in Muscle-Invasive Bladder Cancer'. Code is also mirrored at REPLACE_WITH_YOUR_GITHUB_REPOSITORY_URL. No human-subject data are contained in this deposit; all inputs are public de-identified datasets.",
+    "related_identifiers": [
+      {
+        "identifier": "GSE169379",
+        "relation": "isSupplementedBy",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "10.1038/s41467-021-25103-7",
+        "relation": "cites",
+        "resource_type": "publication-article"
+      }
+    ],
+    "communities": [],
+    "prereserve_doi": true
+  }
+}

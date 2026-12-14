@@ -1,0 +1,19 @@
+# The 1.75 GB count matrix is obtained from GEO, never committed.
+data/GSE169379_MIBC_snSeq.h5ad
+*.h5ad
+
+# Local environments / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Local run artefacts
+*.log
+.Rhistory
+.Rproj.user
+
+# Do not commit regenerated verification output
+results/release_verification.json

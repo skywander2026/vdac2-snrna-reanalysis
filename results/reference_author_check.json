@@ -1,0 +1,319 @@
+[
+  {
+    "n": 1,
+    "doi": "10.3322/caac.21660",
+    "manuscript_surnames": [
+      "Sung",
+      "Ferlay",
+      "Siegel",
+      "Laversanne",
+      "Soerjomataram",
+      "Jemal"
+    ],
+    "crossref_surnames": [
+      "Sung",
+      "Ferlay",
+      "Siegel",
+      "Laversanne",
+      "Soerjomataram",
+      "Jemal",
+      "Bray"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 7
+  },
+  {
+    "n": 2,
+    "doi": "10.7189/jogh.13.04109",
+    "manuscript_surnames": [
+      "Zhang",
+      "Rumgay",
+      "Li",
+      "Ferlay",
+      "Vaccarella",
+      "Yip"
+    ],
+    "crossref_surnames": [
+      "Zhang",
+      "Rumgay",
+      "Li",
+      "Yu",
+      "Pan",
+      "Ni"
+    ],
+    "printed_subset_matches": false,
+    "crossref_full_author_count": 6
+  },
+  {
+    "n": 3,
+    "doi": "10.1038/s41571-023-00744-3",
+    "manuscript_surnames": [
+      "van Hoogstraten",
+      "Vrieling",
+      "van der Heijden",
+      "Kogevinas",
+      "Vermeulen",
+      "Kiemeney LALM"
+    ],
+    "crossref_surnames": [
+      "van Hoogstraten",
+      "Vrieling",
+      "van der Heijden",
+      "Kogevinas",
+      "Richters",
+      "Kiemeney"
+    ],
+    "printed_subset_matches": false,
+    "crossref_full_author_count": 6
+  },
+  {
+    "n": 4,
+    "doi": "10.1042/bst20210753",
+    "manuscript_surnames": [
+      "Yuan",
+      "Dewson",
+      "Czabotar",
+      "Shi"
+    ],
+    "crossref_surnames": [
+      "Yuan",
+      "Dewson",
+      "Czabotar",
+      "Birkinshaw"
+    ],
+    "printed_subset_matches": false,
+    "crossref_full_author_count": 4
+  },
+  {
+    "n": 5,
+    "doi": "10.1126/science.1083995",
+    "manuscript_surnames": [
+      "Cheng",
+      "Sheiko",
+      "Fisher",
+      "Craigen",
+      "Korsmeyer"
+    ],
+    "crossref_surnames": [
+      "Cheng",
+      "Sheiko",
+      "Fisher",
+      "Craigen",
+      "Korsmeyer"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 5
+  },
+  {
+    "n": 6,
+    "doi": "10.1038/s41467-018-07309-4",
+    "manuscript_surnames": [
+      "Chin",
+      "Li",
+      "Tan",
+      "Ninnis",
+      "Reljic",
+      "Scicluna"
+    ],
+    "crossref_surnames": [
+      "Chin",
+      "Li",
+      "Tan",
+      "Ninnis",
+      "Reljic",
+      "Scicluna",
+      "Dagley",
+      "Sandow",
+      "Kelly",
+      "Samson",
+      "Chappaz",
+      "Khaw",
+      "Chang",
+      "Morokoff",
+      "Brinkmann",
+      "Webb",
+      "Hockings",
+      "Hall",
+      "Kueh",
+      "Ryan",
+      "Kluck",
+      "Bouillet",
+      "Herold",
+      "Gray",
+      "Huang",
+      "van Delft",
+      "Dewson"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 27
+  },
+  {
+    "n": 7,
+    "doi": "10.1038/s41586-025-08732-6",
+    "manuscript_surnames": [
+      "Yuan",
+      "Sun",
+      "Shi",
+      "Chen",
+      "Kang",
+      "Tang"
+    ],
+    "crossref_surnames": [
+      "Yuan",
+      "Sun",
+      "Shi",
+      "Chapman",
+      "Hu",
+      "Guy",
+      "Rankin",
+      "KC",
+      "Palacios",
+      "Meng",
+      "Sun",
+      "Zhou",
+      "Yang",
+      "Gottschalk",
+      "Chi"
+    ],
+    "printed_subset_matches": false,
+    "crossref_full_author_count": 15
+  },
+  {
+    "n": 8,
+    "doi": "10.1038/s41577-024-01112-7",
+    "manuscript_surnames": [
+      "Zhang",
+      "Zhang"
+    ],
+    "crossref_surnames": [
+      "Zhang",
+      "Zhang"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 2
+  },
+  {
+    "n": 9,
+    "doi": "10.1038/s41467-021-25960-2",
+    "manuscript_surnames": [
+      "Squair",
+      "Gautier",
+      "Kathe",
+      "Anderson",
+      "James",
+      "Hutson"
+    ],
+    "crossref_surnames": [
+      "Squair",
+      "Gautier",
+      "Kathe",
+      "Anderson",
+      "James",
+      "Hutson",
+      "Hudelle",
+      "Qaiser",
+      "Matson",
+      "Barraud",
+      "Levine",
+      "La Manno",
+      "Skinnider",
+      "Courtine"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 14
+  },
+  {
+    "n": 10,
+    "doi": "10.1038/s41467-022-35519-4",
+    "manuscript_surnames": [
+      "Murphy",
+      "Skene"
+    ],
+    "crossref_surnames": [
+      "Murphy",
+      "Skene"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 2
+  },
+  {
+    "n": 11,
+    "doi": "10.1038/s41467-021-25103-7",
+    "manuscript_surnames": [
+      "Gouin",
+      "Ing",
+      "Plummer",
+      "Rosser",
+      "Ben Cheikh",
+      "Oh"
+    ],
+    "crossref_surnames": [
+      "Gouin",
+      "Ing",
+      "Plummer",
+      "Rosser",
+      "Ben Cheikh",
+      "Oh",
+      "Chen",
+      "Chan",
+      "Furuya",
+      "Tourtellotte",
+      "Knott",
+      "Theodorescu"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 12
+  },
+  {
+    "n": 12,
+    "doi": "10.1126/science.1260419",
+    "manuscript_surnames": [
+      "Uhlén",
+      "Fagerberg",
+      "Hallström",
+      "Lindskog",
+      "Oksvold",
+      "Mardinoglu"
+    ],
+    "crossref_surnames": [
+      "Uhlén",
+      "Fagerberg",
+      "Hallström",
+      "Lindskog",
+      "Oksvold",
+      "Mardinoglu",
+      "Sivertsson",
+      "Kampf",
+      "Sjöstedt",
+      "Asplund",
+      "Olsson",
+      "Edlund",
+      "Lundberg",
+      "Navani",
+      "Szigyarto",
+      "Odeberg",
+      "Djureinovic",
+      "Takanen",
+      "Hober",
+      "Alm",
+      "Edqvist",
+      "Berling",
+      "Tegel",
+      "Mulder",
+      "Rockberg",
+      "Nilsson",
+      "Schwenk",
+      "Hamsten",
+      "von Feilitzen",
+      "Forsberg",
+      "Persson",
+      "Johansson",
+      "Zwahlen",
+      "von Heijne",
+      "Nielsen",
+      "Pontén"
+    ],
+    "printed_subset_matches": true,
+    "crossref_full_author_count": 36
+  }
+]

@@ -1,0 +1,264 @@
+{
+  "n_references": 12,
+  "resolved": 12,
+  "unresolved": [],
+  "citation_order_by_first_appearance": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "order_matches_numeric": true,
+  "uncited_references": [],
+  "undefined_citations": [],
+  "results": [
+    {
+      "n": 1,
+      "doi": "10.3322/caac.21660",
+      "manuscript": "1. Sung H, Ferlay J, Siegel RL, Laversanne M, Soerjomataram I, Jemal A, et al. Global Cancer Statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2021;71(3):209-249. doi:10.3322/caac.21660",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries",
+        "journal": "CA: A Cancer Journal for Clinicians",
+        "short_journal": "CA A Cancer J Clinicians",
+        "first_author_family": "Sung",
+        "n_authors": 7,
+        "year": 2021,
+        "volume": "71",
+        "issue": "3",
+        "page": "209-249",
+        "article_number": null,
+        "type": "journal-article",
+        "publisher": "Wiley"
+      }
+    },
+    {
+      "n": 2,
+      "doi": "10.7189/jogh.13.04109",
+      "manuscript": "2. Zhang Y, Rumgay H, Li M, Ferlay J, Vaccarella S, Yip CH. The global landscape of bladder cancer incidence and mortality in 2020 and projections to 2040. *J Glob Health*. 2023;13:04109. doi:10.7189/jogh.13.04109",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "The global landscape of bladder cancer incidence and mortality in 2020 and projections to 2040",
+        "journal": "Journal of Global Health",
+        "short_journal": "J Glob Health",
+        "first_author_family": "Zhang",
+        "n_authors": 6,
+        "year": 2023,
+        "volume": "13",
+        "issue": null,
+        "page": null,
+        "article_number": "04109",
+        "type": "journal-article",
+        "publisher": "International Society of Global Health"
+      }
+    },
+    {
+      "n": 3,
+      "doi": "10.1038/s41571-023-00744-3",
+      "manuscript": "3. van Hoogstraten LMC, Vrieling A, van der Heijden AG, Kogevinas M, Vermeulen R, Kiemeney LALM. Global trends in the epidemiology of bladder cancer: challenges for public health and clinical practice. *Nat Rev Clin Oncol*. 2023;20:286-301. doi:10.1038/s41571-023-00744-3",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "Global trends in the epidemiology of bladder cancer: challenges for public health and clinical practice",
+        "journal": "Nature Reviews Clinical Oncology",
+        "short_journal": "Nat Rev Clin Oncol",
+        "first_author_family": "van Hoogstraten",
+        "n_authors": 6,
+        "year": 2023,
+        "volume": "20",
+        "issue": "5",
+        "page": "287-304",
+        "article_number": null,
+        "type": "journal-article",
+        "publisher": "Springer Science and Business Media LLC"
+      }
+    },
+    {
+      "n": 4,
+      "doi": "10.1042/bst20210753",
+      "manuscript": "4. Yuan Z, Dewson G, Czabotar PE, Shi J. VDAC2 and the BCL-2 family of proteins. *Biochem Soc Trans*. 2021;49(6):2787-2795. doi:10.1042/bst20210753",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "VDAC2 and the BCL-2 family of proteins",
+        "journal": "Biochemical Society Transactions",
+        "short_journal": "",
+        "first_author_family": "Yuan",
+        "n_authors": 4,
+        "year": 2021,
+        "volume": "49",
+        "issue": "6",
+        "page": "2787-2795",
+        "article_number": null,
+        "type": "journal-article",
+        "publisher": "Portland Press Ltd."
+      }
+    },
+    {
+      "n": 5,
+      "doi": "10.1126/science.1083995",
+      "manuscript": "5. Cheng EH, Sheiko TV, Fisher JK, Craigen WJ, Korsmeyer SJ. VDAC2 inhibits BAK activation and mitochondrial apoptosis. *Science*. 2003;301(5632):513-517. doi:10.1126/science.1083995",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "VDAC2 Inhibits BAK Activation and Mitochondrial Apoptosis",
+        "journal": "Science",
+        "short_journal": "Science",
+        "first_author_family": "Cheng",
+        "n_authors": 5,
+        "year": 2003,
+        "volume": "301",
+        "issue": "5632",
+        "page": "513-517",
+        "article_number": null,
+        "type": "journal-article",
+        "publisher": "American Association for the Advancement of Science (AAAS)"
+      }
+    },
+    {
+      "n": 6,
+      "doi": "10.1038/s41467-018-07309-4",
+      "manuscript": "6. Chin HS, Li MX, Tan IKL, Ninnis RL, Reljic B, Scicluna K, et al. VDAC2 enables BAX to mediate apoptosis and limit tumor development. *Nat Commun*. 2018;9(1):4976. doi:10.1038/s41467-018-07309-4",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "VDAC2 enables BAX to mediate apoptosis and limit tumor development",
+        "journal": "Nature Communications",
+        "short_journal": "Nat Commun",
+        "first_author_family": "Chin",
+        "n_authors": 27,
+        "year": 2018,
+        "volume": "9",
+        "issue": "1",
+        "page": null,
+        "article_number": "4976",
+        "type": "journal-article",
+        "publisher": "Springer Science and Business Media LLC"
+      }
+    },
+    {
+      "n": 7,
+      "doi": "10.1038/s41586-025-08732-6",
+      "manuscript": "7. Yuan S, Sun R, Shi H, Chen X, Kang R, Tang D. VDAC2 loss elicits tumour destruction and inflammation for cancer therapy. *Nature*. 2025;640:1062-1071. doi:10.1038/s41586-025-08732-6",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "VDAC2 loss elicits tumour destruction and inflammation for cancer therapy",
+        "journal": "Nature",
+        "short_journal": "Nature",
+        "first_author_family": "Yuan",
+        "n_authors": 15,
+        "year": 2025,
+        "volume": "640",
+        "issue": "8060",
+        "page": "1062-1071",
+        "article_number": null,
+        "type": "journal-article",
+        "publisher": "Springer Science and Business Media LLC"
+      }
+    },
+    {
+      "n": 8,
+      "doi": "10.1038/s41577-024-01112-7",
+      "manuscript": "8. Zhang Z, Zhang C. Regulation of cGAS-STING signalling and its diversity of cellular outcomes. *Nat Rev Immunol*. 2025;25(6):425-444. doi:10.1038/s41577-024-01112-7",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "Regulation of cGAS–STING signalling and its diversity of cellular outcomes",
+        "journal": "Nature Reviews Immunology",
+        "short_journal": "Nat Rev Immunol",
+        "first_author_family": "Zhang",
+        "n_authors": 2,
+        "year": 2025,
+        "volume": "25",
+        "issue": "6",
+        "page": "425-444",
+        "article_number": null,
+        "type": "journal-article",
+        "publisher": "Springer Science and Business Media LLC"
+      }
+    },
+    {
+      "n": 9,
+      "doi": "10.1038/s41467-021-25960-2",
+      "manuscript": "9. Squair JW, Gautier M, Kathe C, Anderson MA, James ND, Hutson TH, et al. Confronting false discoveries in single-cell differential expression. *Nat Commun*. 2021;12(1):5692. doi:10.1038/s41467-021-25960-2",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "Confronting false discoveries in single-cell differential expression",
+        "journal": "Nature Communications",
+        "short_journal": "Nat Commun",
+        "first_author_family": "Squair",
+        "n_authors": 14,
+        "year": 2021,
+        "volume": "12",
+        "issue": "1",
+        "page": null,
+        "article_number": "5692",
+        "type": "journal-article",
+        "publisher": "Springer Science and Business Media LLC"
+      }
+    },
+    {
+      "n": 10,
+      "doi": "10.1038/s41467-022-35519-4",
+      "manuscript": "10. Murphy AE, Skene NG. A balanced measure shows superior performance of pseudobulk methods in single-cell RNA-sequencing analysis. *Nat Commun*. 2022;13(1):7851. doi:10.1038/s41467-022-35519-4",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "A balanced measure shows superior performance of pseudobulk methods in single-cell RNA-sequencing analysis",
+        "journal": "Nature Communications",
+        "short_journal": "Nat Commun",
+        "first_author_family": "Murphy",
+        "n_authors": 2,
+        "year": 2022,
+        "volume": "13",
+        "issue": "1",
+        "page": null,
+        "article_number": "7851",
+        "type": "journal-article",
+        "publisher": "Springer Science and Business Media LLC"
+      }
+    },
+    {
+      "n": 11,
+      "doi": "10.1038/s41467-021-25103-7",
+      "manuscript": "11. Gouin KH 3rd, Ing N, Plummer JT, Rosser CJ, Ben Cheikh B, Oh C, et al. An N-Cadherin 2 expressing epithelial cell subpopulation predicts response to surgery, chemotherapy and immunotherapy in bladder cancer. *Nat Commun*. 2021;12(1):4906. doi:10.1038/s41467-021-25103-7",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "An N-Cadherin 2 expressing epithelial cell subpopulation predicts response to surgery, chemotherapy and immunotherapy in bladder cancer",
+        "journal": "Nature Communications",
+        "short_journal": "Nat Commun",
+        "first_author_family": "Gouin",
+        "n_authors": 12,
+        "year": 2021,
+        "volume": "12",
+        "issue": "1",
+        "page": null,
+        "article_number": "4906",
+        "type": "journal-article",
+        "publisher": "Springer Science and Business Media LLC"
+      }
+    },
+    {
+      "n": 12,
+      "doi": "10.1126/science.1260419",
+      "manuscript": "12. Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, et al. Tissue-based map of the human proteome. *Science*. 2015;347(6220):1260419. doi:10.1126/science.1260419",
+      "status": "RESOLVED",
+      "crossref": {
+        "title": "Tissue-based map of the human proteome",
+        "journal": "Science",
+        "short_journal": "Science",
+        "first_author_family": "Uhlén",
+        "n_authors": 36,
+        "year": 2015,
+        "volume": "347",
+        "issue": "6220",
+        "page": null,
+        "article_number": "1260419",
+        "type": "journal-article",
+        "publisher": "American Association for the Advancement of Science (AAAS)"
+      }
+    }
+  ]
+}

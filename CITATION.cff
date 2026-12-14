@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated article."
+title: "VDAC2 snRNA-seq re-analysis: depth-aware reproduction package"
+type: software
+authors:
+  - family-names: Yu
+    given-names: Dianjun
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "Department of Urology, Ningbo Medical Center Lihuili Hospital, Ningbo, Zhejiang, China"
+version: "1.0.0"
+date-released: "2026-11-05"
+license: MIT
+repository-code: "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME/vdac2-snrna-reanalysis"
+url: "https://doi.org/REPLACE_WITH_ZENODO_DOI"
+doi: "REPLACE_WITH_ZENODO_DOI"
+abstract: >-
+  Reproducible Python re-analysis of the GSE169379 muscle-invasive bladder cancer
+  single-nucleus RNA-seq count matrix. Demonstrates that detection-based (>=1 UMI)
+  stratification is a library-depth proxy that generates a spurious genome-wide
+  differential-expression signal, and reports a descriptive VDAC2-OXPHOS
+  co-expression after depth matching and patient-level pseudobulk aggregation.
+keywords:
+  - single-nucleus RNA-seq
+  - VDAC2
+  - bladder cancer
+  - library depth
+  - detection bias
+  - pseudobulk
+  - reproducible research
+preferred-citation:
+  type: article
+  title: "Detection-Based Stratification Inflates Single-Nucleus Differential Expression: A Depth-Aware Re-Analysis of VDAC2 in Muscle-Invasive Bladder Cancer"
+  authors:
+    - family-names: Yu
+      given-names: Dianjun
+  year: 2026
+  status: in-preparation
+  note: "Replace this block with the full journal citation after acceptance."

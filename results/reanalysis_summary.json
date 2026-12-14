@@ -1,0 +1,299 @@
+{
+  "matrix": {
+    "n_cells": 67988,
+    "n_genes": 33538,
+    "nnz": 217574056,
+    "X_dtype": "float32",
+    "fraction_noninteger_in_sample": 0.0,
+    "X_is_raw_integer_counts": true,
+    "data_min": 1.0,
+    "data_max_sample": 239.0
+  },
+  "vdac2_detection": {
+    "n_positive": 12623,
+    "n_negative": 55365,
+    "detection_rate": 0.18566511737365418,
+    "raw_min": 0.0,
+    "raw_max": 12.0,
+    "raw_mean": 0.2321291992704595
+  },
+  "depth_bias": {
+    "median_nUMI_positive": 7769.0,
+    "median_nUMI_negative": 4009.0,
+    "nUMI_ratio": 1.9378897480668495,
+    "mean_nUMI_positive": 9286.47975916977,
+    "mean_nUMI_negative": 5581.897281676149,
+    "mannwhitney_p_nUMI": 0.0,
+    "rank_biserial_nUMI": 0.42676009545347693,
+    "median_nFeature_positive": 3965.0,
+    "median_nFeature_negative": 2668.0,
+    "mannwhitney_p_nFeature": 0.0,
+    "rank_biserial_nFeature": 0.40585486997236453,
+    "pearson_r_nUMI_vs_log1p_nFeature": 0.9769394967708819
+  },
+  "celltype_detection": [
+    {
+      "celltype": "Fibroblast",
+      "n_cells": 2076,
+      "detection_rate": 0.1955684007707129,
+      "mean_raw_count": 0.24036608863198458,
+      "mean_log1pCP10K": 0.1927530727334515,
+      "median_nUMI": 4802.0
+    },
+    {
+      "celltype": "Epithelial",
+      "n_cells": 59770,
+      "detection_rate": 0.19078132842563159,
+      "mean_raw_count": 0.24048853940103732,
+      "mean_log1pCP10K": 0.18737956259783714,
+      "median_nUMI": 4623.0
+    },
+    {
+      "celltype": "Endothelial",
+      "n_cells": 1249,
+      "detection_rate": 0.1577261809447558,
+      "mean_raw_count": 0.1801441152922338,
+      "mean_log1pCP10K": 0.16452641947437616,
+      "median_nUMI": 4706.0
+    },
+    {
+      "celltype": "Myeloid",
+      "n_cells": 1765,
+      "detection_rate": 0.14447592067988668,
+      "mean_raw_count": 0.16203966005665724,
+      "mean_log1pCP10K": 0.15429408013521073,
+      "median_nUMI": 4027.0
+    },
+    {
+      "celltype": "Lymphocyte",
+      "n_cells": 3128,
+      "detection_rate": 0.11572890025575447,
+      "mean_raw_count": 0.1272378516624041,
+      "mean_log1pCP10K": 0.14755048111004976,
+      "median_nUMI": 3108.0
+    }
+  ],
+  "epithelial_vs_fibroblast_patient_level": {
+    "n_patients": 25,
+    "median_epithelial": 0.21621458286718645,
+    "median_fibroblast": 0.16559128448616175,
+    "wilcoxon_p": 0.07547956705093384
+  },
+  "patient_pseudobulk": {
+    "n_patients": 25,
+    "VDAC2_log2CPM_range": [
+      4.416981889463898,
+      6.149939063519075
+    ],
+    "VDAC2_log2CPM_median": 5.533734740869025,
+    "VDAC2_zero_count_patients": 0
+  },
+  "patient_spearman": {
+    "n_genes_tested": 33538,
+    "n_q_lt_0_05": 6463,
+    "n_q_lt_0_10": 11226,
+    "min_q": 1.598589839407283e-62,
+    "n_abs_rho_gt_0_6": 2539
+  },
+  "patient_ttest": {
+    "n_high": 12,
+    "n_low": 13,
+    "n_q_lt_0_05": 9994,
+    "n_q_lt_0_10": 13645,
+    "min_q": 0.00023968186265119662,
+    "n_abs_diff_gt_0_5_and_q_lt_0_05": 8676
+  },
+  "original_cell_level": {
+    "n_genes": 33538,
+    "n_up_padj005_lfc025": 3975,
+    "n_down_padj005_lfc025": 5,
+    "n_padj_eq_zero": 11817,
+    "n_pval_eq_zero": 11817,
+    "n_padj_NA": 1589,
+    "lfc_min": -0.328872,
+    "lfc_max": 88.541029,
+    "median_pct_pos": 2.99,
+    "median_pct_neg": 2.77,
+    "fraction_genes_higher_detection_in_positive": 0.6163754547080923
+  },
+  "depth_matching": {
+    "n_bins": 50,
+    "n_matched_positive": 12623,
+    "n_matched_negative": 12623,
+    "median_nUMI_matched_positive": 7769.0,
+    "median_nUMI_matched_negative": 7751.0,
+    "n_up_diff_gt_0_25_all": 3910,
+    "n_down_diff_lt_m0_25_all": 0,
+    "n_up_diff_gt_0_25_after_matching": 456,
+    "n_down_diff_lt_m0_25_after_matching": 331,
+    "median_gene_mean_diff_all": 0.0024023477132760415,
+    "median_gene_mean_diff_matched": -0.0005545432939871656
+  },
+  "epithelial_depth_bias": {
+    "n_epithelial": 59770,
+    "n_positive": 11403,
+    "n_negative": 48367,
+    "detection_rate": 0.19078132842563159,
+    "median_nUMI_positive": 8003.0,
+    "median_nUMI_negative": 4094.0,
+    "nUMI_ratio": 1.9548119198827552,
+    "median_nFeature_positive": 4040.0,
+    "median_nFeature_negative": 2730.0,
+    "rank_biserial_nUMI": 0.4308102559434144,
+    "mannwhitney_p_nUMI_underflow": true
+  },
+  "epithelial_depth_matching": {
+    "n_matched_per_group": 11403,
+    "n_up_gt_0_25_all": 3988,
+    "n_down_lt_m0_25_all": 5,
+    "n_up_gt_0_25_matched": 484,
+    "n_down_lt_m0_25_matched": 349,
+    "median_diff_all": 0.002172835363345718,
+    "median_diff_matched": -0.0005261773217574322
+  },
+  "patient_global_covariation": {
+    "NOTE": "Per-patient median centring on compositional data introduces a shared negative component across all genes (closure artefact). The centring results below are DIAGNOSTIC ONLY and are NOT used for any conclusion in the manuscript.",
+    "spearman_vdac2_vs_patient_median_log2CPM": -0.44461538461538463,
+    "p_vs_median": 0.025956806489614386,
+    "spearman_vdac2_vs_epithelial_fraction": -0.11538461538461539,
+    "p_vs_epithelial_fraction": 0.5828498413809968,
+    "n_q_lt_0_05_uncorrected": 6463,
+    "n_q_lt_0_05_after_patient_centering": 25865,
+    "n_q_lt_0_10_after_patient_centering": 27320,
+    "median_abs_rho_raw": 0.33384615384615385,
+    "median_abs_rho_centered": 0.6875661063478566
+  },
+  "sn_patient_oxphos": {
+    "n_patients": 25,
+    "n_OXPHOS_genes": 15,
+    "spearman_rho": 0.45153846153846156,
+    "p": 0.023465042252043773,
+    "bootstrap_ci95": [
+      0.054908939433301385,
+      0.7162816757125912
+    ],
+    "n_bootstrap": 5000,
+    "spearman_rho_patient_centered": 0.8984615384615385,
+    "p_patient_centered": 1.088098971953544e-09,
+    "hgnc_symbol_sensitivity": {
+      "legacy_21_symbols": [
+        "NDUFS1",
+        "NDUFS2",
+        "NDUFS3",
+        "NDUFS8",
+        "SDHA",
+        "SDHB",
+        "SDHC",
+        "SDHD",
+        "UQCRC1",
+        "UQCRC2",
+        "COX4I1",
+        "COX5A",
+        "COX5B",
+        "COX6B1",
+        "COX7A2",
+        "ATP5A1",
+        "ATP5B",
+        "ATP5C1",
+        "ATP5D",
+        "ATP5O",
+        "ATP5F1"
+      ],
+      "hgnc_map": {
+        "ATP5A1": "ATP5F1A",
+        "ATP5B": "ATP5F1B",
+        "ATP5C1": "ATP5F1C",
+        "ATP5D": "ATP5F1D",
+        "ATP5O": "ATP5PO",
+        "ATP5F1": "ATP5PB"
+      },
+      "present_legacy": [
+        "NDUFS1",
+        "NDUFS2",
+        "NDUFS3",
+        "NDUFS8",
+        "SDHA",
+        "SDHB",
+        "SDHC",
+        "SDHD",
+        "UQCRC1",
+        "UQCRC2",
+        "COX4I1",
+        "COX5A",
+        "COX5B",
+        "COX6B1",
+        "COX7A2"
+      ],
+      "present_after_mapping": [
+        "NDUFS1",
+        "NDUFS2",
+        "NDUFS3",
+        "NDUFS8",
+        "SDHA",
+        "SDHB",
+        "SDHC",
+        "SDHD",
+        "UQCRC1",
+        "UQCRC2",
+        "COX4I1",
+        "COX5A",
+        "COX5B",
+        "COX6B1",
+        "COX7A2",
+        "ATP5F1A",
+        "ATP5F1B",
+        "ATP5F1C",
+        "ATP5F1D",
+        "ATP5PO",
+        "ATP5PB"
+      ],
+      "still_missing": [],
+      "primary_15gene": {
+        "n_genes": 15,
+        "spearman_rho": 0.45153846153846156,
+        "p": 0.023465042252043773,
+        "bootstrap_ci95": [
+          0.054908939433301385,
+          0.7162816757125912
+        ]
+      },
+      "sensitivity_21gene_mapped": {
+        "n_genes": 21,
+        "spearman_rho": 0.5592307692307692,
+        "p": 0.0036577642067670882,
+        "bootstrap_ci95": [
+          0.17770215427941063,
+          0.7635239567233386
+        ]
+      }
+    }
+  },
+  "tcga_multiplicity": {
+    "n_tests": 6,
+    "n_significant_before": 6,
+    "n_BH_q_lt_0_05": 6,
+    "n_bonferroni_lt_0_05": 5,
+    "min_p": 1.32e-63,
+    "max_BH_q": 0.0209
+  },
+  "gsea_reassessment": {
+    "KEGG": {
+      "rows_output": 97,
+      "n_q_lt_0_05": 0,
+      "n_q_lt_0_30": 68,
+      "min_q": 0.0686382159037404
+    },
+    "Hallmark": {
+      "rows_output": 34,
+      "n_q_lt_0_05": 0,
+      "n_q_lt_0_30": 29,
+      "min_q": 0.0902892536427169
+    },
+    "GO_BP": {
+      "rows_output": 3400,
+      "n_q_lt_0_05": 0,
+      "n_q_lt_0_30": 1136,
+      "min_q": 0.15315150999558
+    }
+  }
+}

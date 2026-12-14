@@ -1,0 +1,11 @@
+name: vdac2-reanalysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.10
+  - numpy=2.5.4
+  - h5py=3.16.0
+  - scipy=1.18.1
+  - pandas=3.1.1
+  - matplotlib=3.11.2
+  - pip

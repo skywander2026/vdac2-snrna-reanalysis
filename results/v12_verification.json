@@ -1,0 +1,163 @@
+{
+  "file": "VDAC2_Manuscript_V12_DepthAware_Reanalysis.md",
+  "lines": 211,
+  "checks": [
+    {
+      "check": "no banned legacy/placeholder strings",
+      "pass": true,
+      "detail": "found: []"
+    },
+    {
+      "check": "manuscript is English-only",
+      "pass": true,
+      "detail": "Chinese chars: 0"
+    },
+    {
+      "check": "all embedded images exist",
+      "pass": true,
+      "detail": "missing: []"
+    },
+    {
+      "check": "exactly 7 figures",
+      "pass": true,
+      "detail": "count=7"
+    },
+    {
+      "check": "all vector sources exist",
+      "pass": true,
+      "detail": "n=7 missing=[]"
+    },
+    {
+      "check": "PDF twin for Fig1_UMAP_celltype.png",
+      "pass": true,
+      "detail": "figures/revised/Fig1_UMAP_celltype.pdf"
+    },
+    {
+      "check": "PDF twin for Fig2_detection_bias.png",
+      "pass": true,
+      "detail": "figures/revised/Fig2_detection_bias.pdf"
+    },
+    {
+      "check": "PDF twin for Fig3_celltype_vdac2.png",
+      "pass": true,
+      "detail": "figures/revised/Fig3_celltype_vdac2.pdf"
+    },
+    {
+      "check": "PDF twin for Fig4_patient_oxphos.png",
+      "pass": true,
+      "detail": "figures/revised/Fig4_patient_oxphos.pdf"
+    },
+    {
+      "check": "PDF twin for Fig5_TCGA_forest.png",
+      "pass": true,
+      "detail": "figures/revised/Fig5_TCGA_forest.pdf"
+    },
+    {
+      "check": "PDF twin for Fig6_exploratory.png",
+      "pass": true,
+      "detail": "figures/revised/Fig6_exploratory.pdf"
+    },
+    {
+      "check": "PDF twin for Fig7_CD8_correlation.png",
+      "pass": true,
+      "detail": "figures/revised/Fig7_CD8_correlation.pdf"
+    },
+    {
+      "check": "all citation numbers defined",
+      "pass": true,
+      "detail": "undefined: []"
+    },
+    {
+      "check": "all references cited in text",
+      "pass": true,
+      "detail": "uncited: []"
+    },
+    {
+      "check": "12 reference entries",
+      "pass": true,
+      "detail": "count=12"
+    },
+    {
+      "check": "no duplicate reference numbers",
+      "pass": true,
+      "detail": "n_entries=12"
+    },
+    {
+      "check": "number 67,988 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 33,538 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 12,623 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 18.57% present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 8,003 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 4,094 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 3,988 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 484 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 349 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 11,817 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 6,463 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 0.559 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 0.697 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "number 0.143 present and consistent",
+      "pass": true,
+      "detail": "in_text=True verified=True"
+    },
+    {
+      "check": "figures 1-7 all referenced",
+      "pass": true,
+      "detail": "[1, 2, 3, 4, 5, 6, 7]"
+    }
+  ],
+  "fail": [],
+  "warn": []
+}
